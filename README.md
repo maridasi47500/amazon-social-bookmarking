@@ -4,7 +4,7 @@ enw digital ids
 - :iphone: :standing_woman: :iphone: :standing_man:
 -  :standing_woman: :standing_man:
 - social bookmarking 👍 
-- tes goutts sont plutot entre fille iu entre garcons ? a propos de fille ou garcon, il y a la bibliotheque spacy gender pour le savoir 
+- tes goutts sont plutot dun seul pays ou du monde entier ? entre fille iu entre garcons ? a propos de fille ou garcon, il y a la bibliotheque spacy gender pour le savoir 
 
 - gender-spacy
 
